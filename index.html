@@ -7,15 +7,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,400;1,600&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary-silk: #e2e8f0;
-            --rose-petal: #38bdf8;
-            --dusty-rose: #818cf8;
-            --deep-velvet: #0f172a;
-            --velvet-wine: #1e1b4b;
-            --warm-gold: #f43f5e;
-            --soft-gold: #fda4af;
-            --card-glass: rgba(15, 23, 42, 0.85);
-            --border-glow: rgba(244, 63, 94, 0.35);
+            --primary-silk: #fce7f3;
+            --rose-petal: #fb7185;
+            --dusty-rose: #c084fc;
+            --deep-velvet: #1a0b14;
+            --velvet-wine: #3b0d23;
+            --warm-gold: #fbbf24;
+            --soft-gold: #fde68a;
+            --card-glass: rgba(28, 10, 20, 0.86);
+            --border-glow: rgba(251, 191, 36, 0.35);
         }
 
         * {
@@ -27,7 +27,7 @@
 
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            background: radial-gradient(circle at 50% 20%, #1e1b4b 0%, #0f172a 60%, #020617 100%);
+            background: radial-gradient(circle at 50% 20%, #4c0d29 0%, #1d0914 60%, #090206 100%);
             min-height: 100vh;
             min-height: 100dvh;
             display: flex;
@@ -52,7 +52,7 @@
             position: absolute;
             width: 480px;
             height: 480px;
-            background: radial-gradient(circle, rgba(244, 63, 94, 0.22) 0%, rgba(0,0,0,0) 70%);
+            background: radial-gradient(circle, rgba(251, 191, 36, 0.2) 0%, rgba(244, 63, 94, 0.14) 45%, rgba(0,0,0,0) 72%);
             top: 20%;
             left: 50%;
             transform: translate(-50%, -50%);
@@ -64,7 +64,7 @@
         }
 
         @keyframes pulseGlow {
-            0% { transform: translate(-50%, -50%) scale(0.85); opacity: 0.6; }
+            0% { transform: translate(-50%, -50%) scale(0.85); opacity: 0.65; }
             100% { transform: translate(-50%, -50%) scale(1.25); opacity: 0.95; }
         }
 
@@ -87,14 +87,14 @@
             letter-spacing: 0.5px;
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
             transition: all 0.25s ease;
         }
 
         .combo-pulse {
             transform: scale(1.12);
             border-color: var(--warm-gold);
-            background: rgba(244, 63, 94, 0.25);
+            background: rgba(251, 191, 36, 0.22);
             color: #fff;
         }
 
@@ -105,7 +105,7 @@
             color: var(--warm-gold);
             pointer-events: none;
             z-index: 3000;
-            text-shadow: 0 0 18px rgba(244, 63, 94, 0.9);
+            text-shadow: 0 0 18px rgba(251, 191, 36, 0.9);
             animation: floatUpScore 0.85s ease-out forwards;
         }
 
@@ -132,7 +132,7 @@
             z-index: 1001 !important;
             will-change: transform, opacity;
             animation: floatDown 8.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
-            filter: drop-shadow(0 8px 16px rgba(244, 63, 94, 0.4));
+            filter: drop-shadow(0 8px 16px rgba(251, 191, 36, 0.35));
             touch-action: manipulation;
             font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif !important;
         }
@@ -158,8 +158,8 @@
             background: var(--card-glass);
             padding: 2.5rem 1.8rem 2.2rem;
             border-radius: 40px;
-            box-shadow: 0 35px 100px rgba(0, 0, 0, 0.85), 
-                        0 0 60px rgba(244, 63, 94, 0.12);
+            box-shadow: 0 35px 100px rgba(0, 0, 0, 0.88), 
+                        0 0 60px rgba(251, 191, 36, 0.12);
             backdrop-filter: blur(35px);
             -webkit-backdrop-filter: blur(35px);
             max-width: 92%;
@@ -177,7 +177,7 @@
             color: var(--warm-gold);
             margin-bottom: 2px;
             display: block;
-            text-shadow: 0 0 15px rgba(244, 63, 94, 0.5);
+            text-shadow: 0 0 15px rgba(251, 191, 36, 0.5);
             line-height: 1.1;
         }
 
@@ -194,7 +194,7 @@
         .highlight-name {
             font-family: 'Playfair Display', serif;
             font-style: italic;
-            background: linear-gradient(120deg, #ffffff 10%, #fda4af 50%, #f43f5e 100%);
+            background: linear-gradient(120deg, #ffffff 10%, #fde68a 50%, #fb7185 100%);
             -webkit-background-clip: text;
             background-clip: text;
             color: transparent;
@@ -222,7 +222,7 @@
             font-size: 0.93rem;
             color: var(--soft-gold);
             line-height: 1.5;
-            box-shadow: inset 0 0 15px rgba(0,0,0,0.2);
+            box-shadow: inset 0 0 15px rgba(0,0,0,0.25);
         }
 
         .countdown-grid {
@@ -234,10 +234,10 @@
 
         .time-card {
             background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(244, 63, 94, 0.2);
+            border: 1px solid rgba(251, 191, 36, 0.22);
             border-radius: 22px;
             padding: 1rem 0.3rem;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
             transition: all 0.2s ease;
         }
 
@@ -269,11 +269,11 @@
         }
 
         .total-card {
-            background: linear-gradient(135deg, rgba(244, 63, 94, 0.18), rgba(129, 140, 248, 0.15));
-            border: 1px solid rgba(244, 63, 94, 0.4);
+            background: linear-gradient(135deg, rgba(251, 191, 36, 0.18), rgba(251, 113, 133, 0.16));
+            border: 1px solid rgba(251, 191, 36, 0.42);
             border-radius: 22px;
             padding: 1.1rem 0.5rem;
-            box-shadow: 0 12px 30px rgba(244, 63, 94, 0.15);
+            box-shadow: 0 12px 30px rgba(251, 191, 36, 0.14);
             position: relative;
             overflow: hidden;
         }
@@ -285,7 +285,7 @@
             line-height: 1;
             letter-spacing: -0.5px;
             display: block;
-            text-shadow: 0 0 20px rgba(244, 63, 94, 0.85);
+            text-shadow: 0 0 20px rgba(251, 191, 36, 0.75);
         }
 
         .total-card .label {
@@ -307,7 +307,7 @@
             font-weight: 800;
             color: var(--warm-gold);
             display: none;
-            text-shadow: 0 0 30px rgba(244, 63, 94, 0.95);
+            text-shadow: 0 0 30px rgba(251, 191, 36, 0.95);
         }
     </style>
 </head>
@@ -332,15 +332,15 @@
         </h1>
 
         <div class="emoji-banner">
-            <span class="emoji-fix">🌌</span>
-            <span class="emoji-fix">🖤</span>
+            <span class="emoji-fix">✨</span>
+            <span class="emoji-fix">🍷</span>
             <span class="emoji-fix">👩‍❤️‍💋‍👨</span>
-            <span class="emoji-fix">🖤</span>
-            <span class="emoji-fix">🔥</span>
+            <span class="emoji-fix">🥂</span>
+            <span class="emoji-fix">💛</span>
         </div>
 
         <div class="romantic-quote">
-            „Przez ekran, przez te wszystkie kilometry, dobrze wiem, do kogo wracam.”
+            „Nieważne jak daleko, ważne że każde moje myśli i kroki prowadzą prosto w Twoje ramiona.”
         </div>
         
         <div id="countdown">
@@ -372,13 +372,13 @@
         </div>
 
         <div id="finished-message" class="message">
-            Wreszcie razem, tam gdzie moje miejsce! <span class="emoji-fix">🔥🖤🥂</span>
+            Wreszcie razem, tam gdzie moje miejsce! <span class="emoji-fix">💛🍷🥂</span>
         </div>
     </div>
 
     <script>
-        // Data docelowa: 7 Listopada 2026, godz. 12:00 czasu polskiego (CET/CEST)
-        const targetDate = new Date("2026-11-07T12:00:00+01:00").getTime();
+        // Data docelowa: 5 Grudnia 2026, godz. 12:00 czasu polskiego (CET)
+        const targetDate = new Date("2026-12-05T12:00:00+01:00").getTime();
         let lastVals = { days: "", hours: "", minutes: "", totalHours: "", seconds: "" };
         let score = 0;
         let combo = 0;
@@ -428,7 +428,7 @@
         updateCountdown();
         const intervalId = setInterval(updateCountdown, 1000);
 
-        const emojiPool = ['🖤', '🔥', '✨', '🌹', '🥂', '💫', '🌙', '💫'];
+        const emojiPool = ['💛', '🍷', '✨', '🌹', '🥂', '💫', '🌙', '💖'];
         function spawnFallingEmoji() {
             const container = document.getElementById('floating-emojis-container');
             if(!container) return;
@@ -455,7 +455,7 @@
 
                 if (combo < 3) {
                     comboEl.innerText = combo;
-                    spawnGlitterBurst(x, y, 5, ['🖤', '✨']);
+                    spawnGlitterBurst(x, y, 5, ['💛', '✨']);
                     comboPill.classList.add('combo-pulse');
                     setTimeout(() => comboPill.classList.remove('combo-pulse'), 200);
                 } else {
@@ -464,8 +464,8 @@
                     score += 50;
                     document.getElementById('score-val').innerText = score;
 
-                    spawnScorePopup(x, y, '+50 KLIMAT! 🔥🖤');
-                    spawnGlitterBurst(x, y, 35, ['🖤', '🔥', '✨', '🥂', '🌙']);
+                    spawnScorePopup(x, y, '+50 KLIMAT! ✨💛');
+                    spawnGlitterBurst(x, y, 35, ['💛', '🍷', '✨', '🥂', '🌙']);
                 }
             };
 
@@ -487,7 +487,7 @@
         }
 
         function spawnGlitterBurst(x, y, count, customPool) {
-            const pool = customPool || ['🖤', '🔥', '✨', '🥂'];
+            const pool = customPool || ['💛', '🍷', '✨', '🥂'];
             for(let i = 0; i < count; i++) {
                 const p = document.createElement('div');
                 p.classList.add('burst-glitter');
@@ -517,7 +517,7 @@
 
         window.addEventListener('pointerdown', (e) => {
             if(!e.target.classList.contains('falling-emoji')) {
-                spawnGlitterBurst(e.clientX, e.clientY, 6, ['🖤', '✨']);
+                spawnGlitterBurst(e.clientX, e.clientY, 6, ['💛', '✨']);
             }
         });
     </script>
